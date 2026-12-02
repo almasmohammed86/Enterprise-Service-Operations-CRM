@@ -2,7 +2,7 @@ cusing System;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using EnterpriseServiceOperations.Plugins;
 
-namespace SlaTargetCalculator.Tests
+namespace SlaTargetCalculator.Tsts
 {
     [TestClass]
     public class SlaTargetCalculatorTests
